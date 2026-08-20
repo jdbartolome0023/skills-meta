@@ -1,6 +1,8 @@
 # skills-meta
 
-**12 Claude Skills for Meta Ads**, adapted from the 35 Google Ads skills in [skills-ppc](https://github.com/jdbartolome0023/skills-ppc) by Vicky Lalwani, plus the account's own `meta-ads-auditor-pro`.
+**15 Claude Skills for Meta Ads** - the account's complete Meta skill set in one repo. 12 are adapted from the 35 Google Ads skills in [skills-ppc](https://github.com/jdbartolome0023/skills-ppc) by Vicky Lalwani; 3 are carried over as-is: `meta-ads-auditor-pro` (this account's own extended audit skill) and `meta-audience-builder` / `meta-creative-writer` (from skills-ppc's own Meta cluster, genuinely Meta-native already, not adapted from a Google skill).
+
+The base `meta-ads-auditor` (skills-ppc's original, un-extended Meta audit skill) is deliberately not included here - `meta-ads-auditor-pro` supersedes it (see that skill's own "What changed" section for why).
 
 Built for Kenny Fuels, Aug 2026 - each skill is a real adaptation, not a find-and-replace port. Where Meta's mechanics genuinely differ from Google's (pixel/CAPI vs. conversion tracking, diagnostic rankings vs. Quality Score, hook rate vs. CTR, ad-set delivery vs. keyword bidding), the skill is rebuilt around Meta's actual signals - not Google's renamed.
 
@@ -21,7 +23,12 @@ Read the skill, then give me the output and the actions ranked by impact.
 
 ---
 
-## The 12 skills
+## The 15 skills
+
+### Account Audit
+| Skill | What it does | Source |
+|---|---|---|
+| `meta-ads-auditor-pro` | 7-step account audit: tracking (real coverage numbers), structure, delivery-as-trend, creative diagnostic rankings, funnel, and settings-drift re-verification | This account's own extended skill |
 
 ### Tracking, Money & Pacing
 | Skill | What it does | Adapted from |
@@ -47,13 +54,11 @@ Read the skill, then give me the output and the actions ranked by impact.
 | `meta-lp-cro-auditor` | Diagnoses conversion friction specific to cold, mobile, scroll-interrupted Meta traffic | `lp-cro-auditor` |
 | `meta-form-optimizer` | Tunes a lead form (Instant Form vs. website form) for completion rate vs. lead quality | `form-optimizer` |
 
----
-
-## Already covered, not rebuilt here
-
-- **Account audit** - `meta-ads-auditor-pro` (this account's own extended skill, 7-step structure/delivery/creative/tracking/settings-drift pass)
-- **Audience strategy** - `meta-audience-builder` (in skills-ppc's own Meta cluster)
-- **Creative writing** - `meta-creative-writer` (in skills-ppc's own Meta cluster)
+### Audience & Creative Build
+| Skill | What it does | Source |
+|---|---|---|
+| `meta-audience-builder` | Builds a full-funnel audience stack: prospecting, lookalikes, retargeting, with exclusions | skills-ppc Meta cluster (native, not adapted) |
+| `meta-creative-writer` | Writes Meta ad creative - hook, primary text, headline - across distinct angles matched to awareness stage | skills-ppc Meta cluster (native, not adapted) |
 
 ---
 
