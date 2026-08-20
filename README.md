@@ -1,8 +1,8 @@
 # skills-meta
 
-**15 Claude Skills for Meta Ads** - the account's complete Meta skill set in one repo. 12 are adapted from the 35 Google Ads skills in [skills-ppc](https://github.com/jdbartolome0023/skills-ppc) by Vicky Lalwani; 3 are carried over as-is: `meta-ads-auditor-pro` (this account's own extended audit skill) and `meta-audience-builder` / `meta-creative-writer` (from skills-ppc's own Meta cluster, genuinely Meta-native already, not adapted from a Google skill).
+**19 Claude Skills for Meta Ads** - the account's complete Meta skill set in one repo. Running a "skills-meta audit" pulls in all of them. 16 are adapted from skills-ppc (12 from the 35 Google Ads prompt-skills, 4 from the 9 executable Google Ads Scripts - rebuilt as skills, not standalone scripts, since Meta has no native script-runner and the actual value is the analysis, not unattended scheduling); 3 are carried over as-is: `meta-ads-auditor-pro` (this account's own extended audit skill) and `meta-audience-builder` / `meta-creative-writer` (from skills-ppc's own Meta cluster, genuinely Meta-native already, not adapted from a Google skill).
 
-The base `meta-ads-auditor` (skills-ppc's original, un-extended Meta audit skill) is deliberately not included here - `meta-ads-auditor-pro` supersedes it (see that skill's own "What changed" section for why).
+The base `meta-ads-auditor` (skills-ppc's original, un-extended Meta audit skill) is deliberately not included here - `meta-ads-auditor-pro` supersedes it (see that skill's own "What changed" section for why). Two of the 9 executable scripts were also skipped as redundant rather than ported twice: `ad-schedule-performance-analyzer` overlaps `meta-dayparting-analyzer`, and the script version of `anomaly-detector` is the same analysis as the prompt-skill version already adapted here.
 
 Built for Kenny Fuels, Aug 2026 - each skill is a real adaptation, not a find-and-replace port. Where Meta's mechanics genuinely differ from Google's (pixel/CAPI vs. conversion tracking, diagnostic rankings vs. Quality Score, hook rate vs. CTR, ad-set delivery vs. keyword bidding), the skill is rebuilt around Meta's actual signals - not Google's renamed.
 
@@ -23,7 +23,7 @@ Read the skill, then give me the output and the actions ranked by impact.
 
 ---
 
-## The 15 skills
+## The 19 skills
 
 ### Account Audit
 | Skill | What it does | Source |
@@ -38,6 +38,8 @@ Read the skill, then give me the output and the actions ranked by impact.
 | `meta-budget-allocator` | Recommends where budget should move within an approved envelope, based on real profit and delivery-cap type | `budget-allocator` |
 | `meta-bid-strategy-advisor` | Matches bid strategy (lowest cost / cost cap / bid cap / ROAS floor) to goal, volume, and margin | `bid-strategy-advisor` |
 | `meta-anomaly-detector` | Catches spend/conversion/frequency swings and ad-level delivery skew before they compound | `anomaly-detector` |
+| `meta-silent-winners-losers` | Finds overlooked ads/segments with strong real ROAS getting starved of budget, and quiet underperformers the aggregate numbers hide | `silent-winners-losers` (script) |
+| `meta-seasonal-bid-adjustment-recommender` | Dated, staged ramp-up/wind-down plan for known seasonal demand shifts, from this business's own real historical pattern | `seasonal-bid-adjustment-recommender` (script) |
 
 ### Creative & Delivery
 | Skill | What it does | Adapted from |
@@ -45,6 +47,8 @@ Read the skill, then give me the output and the actions ranked by impact.
 | `meta-diagnostic-ranking-fixer` | Diagnoses a below-average quality/engagement/conversion-rate ranking and gives the specific fix | `quality-score-fixer` |
 | `meta-hook-rate-optimizer` | Lifts hook rate/thumb-stop ratio - Meta's real leading creative-health signal, not CTR alone | `ctr-optimizer` |
 | `meta-dayparting-analyzer` | Finds efficient vs. wasted spend by day/hour and recommends a schedule or bid-adjustment change | `dayparting-analyzer` |
+| `meta-placement-optimizer` | Finds placements (Feed/Reels/Stories/Audience Network) burning spend and recommends specific exclusions | `placement-exclusion-automator` (script) |
+| `meta-geo-exclusion-analyzer` | Checks geo targeting against real delivery capability first (structural waste), then against performance | `location-excluder` (script) |
 
 ### Landing Page & CRO
 | Skill | What it does | Adapted from |
